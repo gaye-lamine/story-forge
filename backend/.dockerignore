@@ -1,0 +1,10 @@
+node_modules
+temp_projects
+build
+.env
+*.log
+.DS_Store
+.git
+.gitignore
+Godot_v4.2.1-stable_linux.x86_64.zip
+Godot_v4.2.1-stable_export_templates.tpz
